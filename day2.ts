@@ -1,6 +1,4 @@
-import { group } from "node:console";
 import fs from "node:fs";
-const input = fs.readFileSync("./inputs/day2.txt", "utf8").trimEnd();
 
 const positions: { [k: string]: number } = "roygbv"
   .split("")
@@ -35,6 +33,7 @@ export const part2 = (input: string): number => {
 };
 
 if (import.meta.path === Bun.main) {
+  const input = fs.readFileSync("./inputs/day2.txt", "utf8").trimEnd();
   console.log("part 1: ", part1(input));
   console.log("part 2: ", part2(input));
 }
